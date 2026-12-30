@@ -1,0 +1,18 @@
+{
+  "name": "Mijn kilometerregistratie 2027",
+  "short_name": "Kilometerregistratie",
+  "id": "/kilometerregistratie-app/app/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#edf3f5",
+  "theme_color": "#124c62",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
